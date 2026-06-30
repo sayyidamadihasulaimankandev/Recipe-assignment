@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background: #DCE0E3;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+.recipe_card {
+    width: 400px;
+    min-height: 700px;
+    border: 2px dashed white;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 8px 8px 8px 8px;
+    background: white;
+    line-height: 1.5;
+}
+
+section h2,
+section ul,
+section li,
+header>*,
+footer h2,
+footer p,
+footer table {
+    margin-bottom: 10px;
+}
+
+header img {
+    border-radius: 8px;
+    height: 240px;
+    width: 100%;
+}
+
+header h1 {
+    color: #939A59;
+}
+
+
+ul li::marker,
+ol li::marker {
+    columns: black;
+}
+
+
+header p,
+footer p,
+div ul li,
+div ol li {
+    color: #666564;
+}
+
+.nutrition td:nth-child(2) {
+    color: #BF0400;
+    font-weight: bold;
+}
+
+
+#preparation-time {
+    background: rgba(161, 169, 72, 0.2);
+    border-radius: 8px;
+    padding: 10px 20px 10px;
+}
+
+#preparation-time li {
+    list-style-position: inside;
+}
+
+.same-color {
+    color: #9B3000;
+}
+
+ol li::marker {
+    color: #BF0400;
+}
+
+
+.spacing {
+    padding-left: 15px;
+}
+
+
+.highlight {
+    color: black;
+    font-weight: bold;
+
+}
+
+
+.nutrition th,
+.nutrition td {
+    padding: 5px;
+    border: 1px solid gray;
+}
+
+.nutrition table {
+    border-collapse: collapse;
+}
